@@ -1,6 +1,6 @@
 # Jhonata Nazareno Campelo Cirqueira
 
-**Desenvolvedor Java Sênior | Full Stack | Quarkus & Spring Boot | React & Angular**
+**Desenvolvedor Full Stack Sênior | Arquiteto de Software | Java/Quarkus & Angular | IA Generativa Aplicada**
 
 📍 Goiânia, GO — Brasil (Remoto)
 📧 jhonatask@gmail.com
@@ -11,20 +11,38 @@
 
 ## Sobre mim
 
-Desenvolvedor Java com **6+ anos de experiência** em desenvolvimento full stack de aplicações empresariais. Especializado em arquitetura de microservices, APIs REST e sistemas cloud-native. Expertise consolidada em **Quarkus (4+ anos)** e **Spring Boot**, com experiência prática com **Java 21** em produção — incluindo DDD com bounded contexts, aggregate roots e domain events.
+Desenvolvedor Full Stack Sênior com **8+ anos de experiência** em desenvolvimento end-to-end de aplicações empresariais, atuando como **referência técnica e arquiteto de software** em ecossistemas de produção críticos (TMS de transporte, EHS industrial). Especialista em **Quarkus (4+ anos)** e **Spring Boot**, com experiência prática em **Java 21**, e também em **Angular**, **Vue 3** e **Flutter/Dart** em produtos multiplataforma (API, portal web, apps mobile).
 
-Atuação em todo o ciclo de desenvolvimento: da análise de requisitos ao deploy e manutenção, aplicando **Arquitetura Limpa**, **SOLID**, **TDD** e **Clean Code**. Participante ativo de comunidade Quarkus, onde auxilia desenvolvedores iniciantes.
+Histórico de diagnóstico técnico, definição de roadmap, correção de vulnerabilidades críticas (**OWASP**) e ganhos de performance mensuráveis (ex.: redução de payload de 162 MB para poucos KB). Em evolução ativa para **integração de IA generativa e agentes de IA** em fluxos de negócio reais — da comunicação de eventos de segurança do trabalho a automação de pedidos via WhatsApp em projeto autoral. Aplica **Arquitetura Limpa**, **SOLID**, **TDD** e **DDD** em todo o ciclo de desenvolvimento. Participante ativo de comunidade Quarkus, onde auxilia desenvolvedores iniciantes.
 
 ---
 
 ## Experiência profissional
 
-### Engenheiro de Software — Softplan *(Jan/2024 – Atual)*
+### Desenvolvedor Sênior / Referência Técnica e Arquiteto de Software — JNC Tecnologia LTDA *(Jul/2026 – Atual)*
+> Cliente: PGP — Sistema TMS de Gestão de Transporte e Entregas · Remoto · Prestação de serviços PJ (CNPJ 24.328.454/0001-54)
+
+Referência técnica e arquiteto de um ecossistema TMS com 5 sistemas (API Java/Spring Boot, portal Vue 3, consumidor SQS, 2 apps Flutter). Diagnóstico técnico completo (arquitetura, segurança OWASP, dívida técnica, DevOps, testes) com roadmap de curto/médio/longo prazo. Correção de vulnerabilidades críticas, quebra de "God Services" com SOLID/Clean Code, testes de integração com Testcontainers, versionamento de banco com Flyway, redução de payload de 162 MB para poucos KB, evolução de apps Flutter (fila offline, roteirização com OSRM) e implantações em produção via Azure DevOps/ECS/Fargate/RDS.
+
+`Java 17/21` `Spring Boot 3` `Vue 3` `Flutter/Dart` `Riverpod` `Drift` `PostgreSQL` `Flyway` `Testcontainers` `AWS (ECS, RDS, SQS, Cognito, CloudWatch)` `Azure DevOps` `OSRM`
+
+---
+
+### Desenvolvedor Full Stack (Angular / Java Quarkus) — JNC Tecnologia LTDA *(Jul/2026 – Atual)*
+> Cliente: Usiminas — Sistema SIASSO (Saúde e Segurança do Trabalho) · Remoto · Prestação de serviços PJ (CNPJ 24.328.454/0001-54)
+
+Desenvolvimento evolutivo e sustentação do SIASSO, sistema corporativo de comunicação, validação e consulta de desvios e incidentes de segurança do trabalho. Front-end em Angular/TypeScript e back-end em Java/Quarkus com Oracle PL/SQL. Atuação no Projeto PRJ-1903 — **Agentes de IA na Comunicação de Eventos**.
+
+`Angular` `TypeScript` `Java` `Quarkus` `Oracle PL/SQL` `Agentes de IA`
+
+---
+
+### Engenheiro de Software — Softplan *(Jan/2024 – Abr/2026)*
 > Florianópolis, SC (Remoto)
 
 Desenvolvimento end-to-end de features em Java (8/11/17/21), Spring Boot 3.x, Quarkus, React e Angular. Implementação de APIs RESTful com OpenAPI/Swagger, integração entre sistemas e sustentação de soluções críticas seguindo Arquitetura Limpa e SOLID.
 
-`Java` `Spring Boot 3.x` `Quarkus` `React` `Angular` `TypeScript` `REST` `OpenAPI` `Git`
+`Java` `Spring Boot 3.x` `Quarkus` `React` `Angular` `TypeScript` `REST` `OpenAPI` `AWS` `Azure` `Git`
 
 ---
 
@@ -77,6 +95,13 @@ Liderança técnica na implantação de sistemas de controle de acesso para cond
 
 ## Projetos pessoais
 
+### Manager Delivery — Automação de Pedidos via WhatsApp Business API (em produção)
+> `Java 21` `Spring Boot 3.2` `PostgreSQL 16` `Flyway` `Next.js 14` `TypeScript` `WhatsApp Business Cloud API` `ESC/POS` `Docker`
+
+Sistema de gestão de pedidos usado por restaurante real: bot conversacional no WhatsApp que conduz o pedido do cliente do início ao fim (com reconhecimento de clientes recorrentes), painel web para atendentes com cardápio configurável e customização de itens, impressão térmica automática (ESC/POS) e rastreamento de status. Evolução planejada: migrar o fluxo de conversa (hoje uma máquina de estados) para um **agente conversacional baseado em LLM**, usado como projeto de estudo prático de integração de **IA generativa** em stacks Java.
+
+---
+
 ### MVP Mão na Roda — Sistema de Serviços On-Demand
 > `Java 21` `Quarkus 3.x` `PostgreSQL 15` `Hibernate Panache` `JWT` `WebSocket` `PostGIS` `Docker` `DDD`
 
@@ -124,13 +149,17 @@ Sistema completo (backend, frontend web e mobile) para gestão de feedbacks acad
 | Categoria | Tecnologias |
 |---|---|
 | **Backend** | Java 8/11/17/21 · Spring Boot 2.x/3.x · Spring Framework · Spring WebFlux · Quarkus 3.x · Java EE |
-| **ORM & Persistência** | JPA · Hibernate · Panache ORM · Flyway · Liquibase · MapStruct |
+| **Frontend** | Angular · Vue 3 · React · Next.js · TypeScript · JavaScript |
+| **Mobile** | Flutter · Dart · Riverpod · Drift |
+| **ORM & Persistência** | JPA · Hibernate · Panache ORM · Flyway · Liquibase · MapStruct · Oracle PL/SQL |
 | **Bancos de Dados** | PostgreSQL · MySQL · SQL Server · Oracle · MongoDB · Redis |
-| **Mensageria** | RabbitMQ · Apache Kafka · Spring AMQP · Event-Driven Architecture |
-| **Cloud & DevOps** | Docker · Kubernetes · AWS (S3, Lambda) · CI/CD (Jenkins, GitLab CI, GitHub Actions) |
+| **Mensageria** | RabbitMQ · Apache Kafka · AWS SQS · Spring AMQP |
+| **Cloud & DevOps** | AWS (ECS, Fargate, RDS, SQS, Cognito, CloudWatch, S3, Lambda) · Azure DevOps · Docker · Kubernetes · CI/CD |
+| **Segurança** | OWASP · JWT · OAuth2 · AWS Cognito · Isolamento multi-tenant |
+| **IA Generativa** | Agentes de IA · Integração de LLMs em Java/Quarkus · Agentes conversacionais |
 | **Testes** | JUnit 4/5 · Mockito · TestContainers · TDD |
 | **Arquitetura** | Clean Architecture · DDD · SOLID · Microservices · BFF · API Gateway · Reactive |
-| **Frontend** | React · Angular · Next.js · TypeScript · JavaScript · HTML5 · CSS3 |
+| **Roteirização & Geo** | OSRM · PostGIS |
 | **Ferramentas** | Maven · Gradle · Git · IntelliJ IDEA · Postman · OpenAPI/Swagger · Jira |
 
 ---
@@ -144,10 +173,10 @@ Estácio — Tecnologia da Informação / Sistemas da Informação
 
 ## Cursos e certificações
 
-- Semana Spring React
-- Object Calisthenics: Exercitando a Orientação a Objetos
 - Desenvolvimento Rápido de Aplicações em Python para Cloud, IoT e BigData
+- Semana Spring React
 - Programação para Internet
+- Object Calisthenics: Exercitando a Orientação a Objetos
 - PHP Orientado a Objetos
 
 ---
@@ -165,6 +194,3 @@ Estácio — Tecnologia da Informação / Sistemas da Informação
 |---|---|
 | Português | Nativo |
 | Inglês | Básico (Leitura e Escrita) |
-
----
-
